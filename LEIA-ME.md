@@ -75,3 +75,13 @@ Edite o topo de cada `public/upX/index.html` (bloco "CONFIGURAÇÃO DA PÁGINA")
 
 A cor do aviso "Seu vídeo já começou / Clique para ouvir" (roxo no Upsell 1,
 laranja no Upsell 2) é configurada no painel do vturb, em cada player.
+
+## Página B — teste A/B (outra fonte de tráfego)
+
+Link: **https://stronglifeusa.online/guia-memoria/** → checkout direto (sem quiz).
+Versão "compliance": sem promessa de cura, sem depoimentos/casos, com aviso de saúde,
+garantia de 7 dias, Política de Privacidade e Termos de Uso.
+
+- `public/guia-memoria/index.html` → topo do arquivo: `checkoutUrl`, `preco`, `parcelas`
+- Toda venda que sai daqui leva `utm_content=lp-b-guia-memoria` (se o anúncio não mandar outro)
+- Preencha [NOME DA EMPRESA], CNPJ/CPF e e-mail em `privacidade/` e `termos/`

@@ -31,3 +31,7 @@
 /up2/*
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: noindex
+
+# Página B (teste A/B em outra fonte de tráfego)
+/guia-memoria/*
+  Cache-Control: public, max-age=0, must-revalidate
