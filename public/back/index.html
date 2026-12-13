@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atenção! Não feche essa página ainda</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/assets/fonts/poppins-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO DA PÁGINA DE BACK REDIRECT — edite só esta parte
+   ===================================================================== */
+window.BACK_CONFIG = {
+  /* Link do checkout COM o desconto. As UTMs que chegarem nesta página
+     são repassadas automaticamente pro link. */
+  checkoutUrl: "",
+
+  /* Preços (o valor do desconto é calculado sozinho: "de" menos "por") */
+  precoDe:  "97,00",
+  precoPor: "67,90",
+
+  /* Texto do botão */
+  botao: "SIM, QUERO MEU DESCONTO EXCLUSIVO!",
+
+  /* Pixel da Utmify (opcional) */
+  utmifyPixelId: ""
+};
+/* ===================================================================== */
+</script>
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(/assets/fonts/poppins-700-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;background:#fff;color:#111;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:540px;margin:0 auto;padding:24px 20px 48px;display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center}
+.icon{display:block}
+.titulo{color:#e30613;font-weight:700;font-size:21px;line-height:1.3}
+.lead{font-weight:700;font-size:16px}
+.lead + .lead{margin-top:14px}
+.verde{color:#12b312}
+.bloco h2{font-size:18px;font-weight:700;margin-bottom:6px}
+.bloco p{font-size:17px;font-weight:400}
+.pequeno{font-size:15px}
+.de{color:#e30613;text-decoration:line-through;font-weight:500;font-size:18px}
+.por{font-weight:700;font-size:19px;text-transform:uppercase}
+.cta{display:block;width:100%;background:#0bbf0b;color:#fff;font-weight:700;font-size:16px;text-transform:uppercase;text-decoration:none;padding:20px 16px;border:2px solid #222;border-radius:10px;box-shadow:inset 0 -8px 0 #079407;animation:pulse 1.6s ease-in-out infinite}
+.cta:active{transform:translateY(2px)}
+@keyframes pulse{50%{transform:scale(1.03)}}
+.final{font-weight:700;font-size:15px}
+.selo{background:#fdecec;border:2px dashed #e30613;color:#e30613;border-radius:14px;padding:14px 22px;font-weight:700;font-size:28px;line-height:1.1}
+.selo small{display:block;font-size:13px;font-weight:500;color:#555;margin-top:4px}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- ícone de alerta -->
+  <svg class="icon" width="86" height="76" viewBox="0 0 86 76" aria-hidden="true">
+    <path d="M38 6 L4 66 Q2 72 8 72 H78 Q84 72 82 66 L48 6 Q43 -1 38 6Z" fill="#fcd34d" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="39" y="24" width="8" height="28" rx="4" fill="#111"/><circle cx="43" cy="61" r="5" fill="#111"/>
+  </svg>
+
+  <div>
+    <p class="titulo">ATENÇÃO! Não feche essa página ainda...</p>
+    <p class="lead" style="margin-top:10px">Você chegou até o final, e por isso liberamos um desconto especial de <span class="verde">R$ <span id="desconto">30,00</span> na sua Receita!</span></p>
+  </div>
+
+  <!-- etiqueta de desconto -->
+  <svg class="icon" width="90" height="120" viewBox="0 0 90 120" aria-hidden="true">
+    <path d="M34 2 v20" stroke="#e05252" stroke-width="3"/>
+    <path d="M22 26 h46 l14 16 v68 q0 6 -6 6 h-62 q-6 0 -6 -6 v-68z" fill="#f87171" transform="rotate(-8 45 70)"/>
+    <path d="M16 22 h46 l14 16 v68 q0 6 -6 6 h-62 q-6 0 -6 -6 v-68z" fill="#ef4444"/>
+    <circle cx="34" cy="30" r="4" fill="#fff"/>
+    <text x="38" y="88" font-family="Poppins,Arial,sans-serif" font-size="40" font-weight="500" fill="#fff" text-anchor="middle">%</text>
+  </svg>
+
+  <div class="bloco">
+    <h2>Leia abaixo para entender:</h2>
+    <p>Não quero que o dinheiro seja um problema para você voltar a lembrar de tudo e nunca mais passar vergonha na frente da família!</p>
+  </div>
+
+  <p class="pequeno">Por isso, para quem chegou até aqui, liberamos uma <strong>oferta especial</strong>, válida só nesta página.</p>
+
+  <div class="selo">R$ <span id="desconto2">30,00</span> OFF<small>desconto exclusivo desta página</small></div>
+
+  <div>
+    <p class="de">De R$ <span id="precoDe">97,00</span></p>
+    <p class="por">Por apenas <span class="verde">R$ <span id="precoPor">67,90</span></span></p>
+  </div>
+
+  <a class="cta" id="cta" href="#">SIM, QUERO MEU DESCONTO EXCLUSIVO!</a>
+
+  <p class="final">Atenção: se você sair desta página, esse desconto não aparece de novo!</p>
+</main>
+<script>
+(function(){
+  var c=window.BACK_CONFIG||{};
+  function num(v){return parseFloat(String(v||"0").replace(/\./g,"").replace(",","."))||0;}
+  function brl(n){return n.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/g,".");}
+  var de=num(c.precoDe), por=num(c.precoPor), off=Math.max(0,de-por);
+  function set(id,v){var e=document.getElementById(id); if(e) e.textContent=v;}
+  set("precoDe",brl(de)); set("precoPor",brl(por)); set("desconto",brl(off)); set("desconto2",brl(off));
+
+  var cta=document.getElementById("cta");
+  if(c.botao) cta.textContent=c.botao;
+  var url=c.checkoutUrl||"";
+  if(url){
+    try{var u=new URL(url),q=new URLSearchParams(location.search);
+      q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v);}); url=u.toString();}catch(e){}
+    cta.href=url;
+  }
+
+  if(c.utmifyPixelId){
+    window.pixelId=c.utmifyPixelId;
+    var p=document.createElement("script");p.src="https://cdn.utmify.com.br/scripts/pixel/pixel.js";p.async=true;p.defer=true;document.head.appendChild(p);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+# Quiz Vick Memória — pronto para Cloudflare Pages
+
+## Estrutura
+
+```
+site/
+├── public/                 ← É ISTO que vai pro Cloudflare Pages
+│   ├── index.html          ← o quiz (layout, lógica e CONFIGURAÇÃO no topo)
+│   ├── back/index.html     ← página de BACK REDIRECT (link: seudominio.com/back/)
+│   ├── _headers            ← cache e segurança do Cloudflare
+│   ├── favicon.ico
+│   ├── data/
+│   │   ├── quiz.json       ← todas as etapas do quiz (versão no ar)
+│   │   └── quiz-a.json     ← versão A antiga (só abre com ?xqv=A)
+│   └── assets/
+│       ├── img/            ← imagens (avif + webp, vários tamanhos)
+│       ├── fonts/          ← fonte Poppins
+│       └── report-grid.svg
+├── ETAPAS.md               ← mapa do quiz, etapa por etapa
+├── wrangler.toml           ← config do Cloudflare (pasta de saída = public)
+└── _original/              ← cópia baixada antes da organização (não sobe)
+```
+
+## Como publicar no Cloudflare Pages
+
+**Jeito mais simples (arrastar):** Cloudflare → Workers & Pages → Create → Pages →
+"Upload assets" → arraste a pasta **public** (não a pasta site inteira).
+
+**Pelo Git:** suba a pasta `site` num repositório. No Cloudflare, deixe
+"Build command" vazio e "Build output directory" = `public`.
+
+## Onde mexer (topo do public/index.html, bloco "CONFIGURAÇÃO DO SEU QUIZ")
+
+- `transicao` → VSL curta Etapa 1 (meio do quiz, etapas EU 22 / FAM 22) — já preenchido
+- `venda` → VSL curta Etapa 2 (última página, VSL) — já preenchido
+- `UTMIFY_PIXEL_ID` → seu pixel da Utmify (vazio = desligado)
+- `BACK_REDIRECT_URL` → pra onde vai quem tenta sair da página de venda (vazio = desligado)
+
+Os "preload" dos vídeos já estão nas etapas certas: o vídeo da Etapa 1 começa a
+carregar na etapa 21 e o da Etapa 2 na etapa 27, pra abrir rápido.
+
+O botão "Continuar Respondendo" da etapa 22 aparece depois de 55 segundos.
+
+## Página de back redirect
+
+Link para colocar no back redirect do checkout: **https://SEU-DOMINIO/back/**
+
+Página de desconto (sem vídeo). Edite o topo de `public/back/index.html`:
+- `checkoutUrl` → link do checkout COM o desconto (as UTMs são repassadas)
+- `precoDe` / `precoPor` → preços; o valor do desconto é calculado sozinho
+- `botao` → texto do botão
+- `utmifyPixelId` → pixel da Utmify (opcional)
+
+## IMPORTANTE — vturb
+No painel do vturb, adicione o seu domínio do Cloudflare na lista de
+domínios permitidos dos dois vídeos. Sem isso o player mostra
+"Este domínio não está na lista de domínios permitidos".
