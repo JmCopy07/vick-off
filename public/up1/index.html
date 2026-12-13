@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Espere! Não feche esta página</title>
+<link rel="icon" href="/favicon.ico">
+<!-- vídeo: conecta e pré-carrega o player antes de tudo -->
+<script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
+<link rel="preconnect" href="https://scripts.converteai.net" crossorigin>
+<link rel="preconnect" href="https://cdn.converteai.net" crossorigin>
+<link rel="dns-prefetch" href="https://images.converteai.net">
+<link rel="dns-prefetch" href="https://license.vturb.com">
+<link rel="preload" href="https://scripts.converteai.net/6f47c260-548f-4b02-a477-be98a3b6a304/players/6b1e007e8f160f7c6840950a/v4/player.js" as="script">
+<link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+<link rel="preload" href="https://cdn.converteai.net/6f47c260-548f-4b02-a477-be98a3b6a304/6b1e007be79c939a4ee5a241/main.m3u8" as="fetch" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- adianta o player do Upsell 2 (próxima página) -->
+<link rel="prefetch" href="https://scripts.converteai.net/6f47c260-548f-4b02-a477-be98a3b6a304/players/6b1e007ad17ca88486e61db1/v4/player.js" as="script">
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO DA PÁGINA UPSELL 1 — edite só esta parte
+   ===================================================================== */
+window.UPSELL_CONFIG = {
+  /* Cole aqui (entre as crases) o código do botão de compra 1-clique
+     que o seu checkout te dá para upsell. Ele aparece logo abaixo do vídeo.
+     Vazio = não mostra nada (use o botão do próprio vturb, se preferir). */
+  codigoCheckout: ``,
+
+  /* Segundos até o código do checkout aparecer (0 = na hora).
+     Ex.: 300 = aparece aos 5 minutos de vídeo. */
+  atrasoCheckout: 0,
+
+  /* Link "Não, obrigado" (opcional). Vazio = não mostra. */
+  linkRecusar: "",
+  textoRecusar: "Não, obrigado. Quero recusar essa oferta.",
+
+  /* Pixel da Utmify (opcional) */
+  utmifyPixelId: ""
+};
+/* ===================================================================== */
+</script>
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(/assets/fonts/poppins-700-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Poppins,system-ui,sans-serif;background:#fff;color:#111;line-height:1.35;-webkit-font-smoothing:antialiased}
+.wrap{width:100%;max-width:760px;margin:0 auto;padding:16px 16px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.barra{width:100%;height:12px;border-radius:99px;background:#e5eef6;overflow:hidden;margin-bottom:22px}
+.barra i{display:block;height:100%;width:92%;border-radius:99px;background:linear-gradient(90deg,#03659e,#0788cf);animation:enche 1.2s ease-out}
+@keyframes enche{from{width:20%}}
+h1{font-size:clamp(20px,5.4vw,28px);font-weight:700;line-height:1.22;max-width:560px}
+h1 b{color:#ff0d0d;font-weight:700}
+.sub{font-size:clamp(14px,3.8vw,17px);color:#333;margin-top:6px;max-width:560px}
+.chamada{font-size:clamp(13px,3.6vw,16px);font-weight:700;margin:22px 0 14px}
+/* vídeo horizontal: ocupa a largura toda, sem bordas laterais no celular */
+.video{width:100%;max-width:720px;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 8px 28px rgba(0,0,0,.14)}
+.video vturb-smartplayer{display:block;width:100%}
+@media (max-width:520px){
+  .wrap{padding:12px 0 32px}
+  .barra,h1,.sub,.chamada,.rodape,.acoes{margin-left:16px;margin-right:16px}
+  .barra{width:calc(100% - 32px);margin-bottom:16px}
+  .video{border-radius:0;box-shadow:none}
+  .chamada{margin-top:16px;margin-bottom:10px}
+}
+/* celular deitado: vídeo ocupa a tela */
+@media (orientation:landscape) and (max-height:500px){
+  .barra,.sub{display:none}
+  .video{max-width:calc((100vh - 24px)*16/9)}
+}
+.acoes{width:100%;max-width:720px;margin-top:20px}
+.acoes:empty{display:none}
+.recusar{display:inline-block;margin-top:16px;font-size:13px;color:#777;text-decoration:underline}
+.rodape{font-size:clamp(13px,3.6vw,15px);margin-top:26px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="barra"><i></i></div>
+  <h1>ESPERE! <b>NÃO</b> feche esta página ainda!</h1>
+  <p class="sub">Sua compra foi aprovada. Antes de acessar, assista o vídeo abaixo: ele tem uma oportunidade que só aparece agora.</p>
+  <p class="chamada">Clique abaixo e Veja o Que Vai Acontecer ao Usar o Truque👇</p>
+
+  <div class="video">
+    <vturb-smartplayer id="vid-6b1e007e8f160f7c6840950a" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/6f47c260-548f-4b02-a477-be98a3b6a304/players/6b1e007e8f160f7c6840950a/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+  </div>
+
+  <div class="acoes" id="acoes"></div>
+
+  <p class="rodape">Esta oferta só aparece nesta página ⚠️</p>
+</main>
+<script>
+(function(){
+  var c=window.UPSELL_CONFIG||{}, box=document.getElementById("acoes");
+  function mostrar(){
+    if(c.codigoCheckout && c.codigoCheckout.trim()){
+      var d=document.createElement("div"); d.innerHTML=c.codigoCheckout; box.appendChild(d);
+      d.querySelectorAll("script").forEach(function(o){var s=document.createElement("script");
+        for(var i=0;i<o.attributes.length;i++)s.setAttribute(o.attributes[i].name,o.attributes[i].value);
+        if(!o.src)s.text=o.text;o.parentNode.replaceChild(s,o);});
+    }
+    if(c.linkRecusar){
+      var a=document.createElement("a"); a.className="recusar"; a.textContent=c.textoRecusar||"Não, obrigado";
+      try{var u=new URL(c.linkRecusar,location.href);new URLSearchParams(location.search).forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v);});a.href=u.toString();}catch(e){a.href=c.linkRecusar;}
+      box.appendChild(a);
+    }
+  }
+  if(+c.atrasoCheckout>0) setTimeout(mostrar,c.atrasoCheckout*1000); else mostrar();
+  if(c.utmifyPixelId){window.pixelId=c.utmifyPixelId;var p=document.createElement("script");p.src="https://cdn.utmify.com.br/scripts/pixel/pixel.js";p.async=true;p.defer=true;document.head.appendChild(p);}
+})();
+</script>
+</body>
+</html>

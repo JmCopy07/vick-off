@@ -23,3 +23,11 @@
 /back/*
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: noindex
+
+# Páginas de upsell: sempre a versão mais nova, fora do Google
+/up1/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex
+/up2/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex

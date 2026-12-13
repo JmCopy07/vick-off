@@ -7,6 +7,8 @@ site/
 ├── public/                 ← É ISTO que vai pro Cloudflare Pages
 │   ├── index.html          ← o quiz (layout, lógica e CONFIGURAÇÃO no topo)
 │   ├── back/index.html     ← página de BACK REDIRECT (link: seudominio.com/back/)
+│   ├── up1/index.html      ← UPSELL 1 (link: seudominio.com/up1/)
+│   ├── up2/index.html      ← UPSELL 2 (link: seudominio.com/up2/)
 │   ├── _headers            ← cache e segurança do Cloudflare
 │   ├── favicon.ico
 │   ├── data/
@@ -55,3 +57,21 @@ Página de desconto (sem vídeo). Edite o topo de `public/back/index.html`:
 No painel do vturb, adicione o seu domínio do Cloudflare na lista de
 domínios permitidos dos dois vídeos. Sem isso o player mostra
 "Este domínio não está na lista de domínios permitidos".
+
+## Páginas de upsell
+
+- Upsell 1: **https://stronglifeusa.online/up1/**
+- Upsell 2: **https://stronglifeusa.online/up2/**
+
+Vídeo horizontal (16:9): no celular ocupa a largura toda da tela; com o celular
+deitado, o vídeo cresce pra caber na tela. O player já começa a carregar no topo da página,
+e o Upsell 1 já adianta o player do Upsell 2.
+
+Edite o topo de cada `public/upX/index.html` (bloco "CONFIGURAÇÃO DA PÁGINA"):
+- `codigoCheckout` → código do botão de compra 1-clique do seu checkout (aparece abaixo do vídeo)
+- `atrasoCheckout` → segundos até esse botão aparecer (0 = na hora)
+- `linkRecusar` → link do "Não, obrigado" (ex.: /up2/ no Upsell 1). Vazio = não aparece
+- `utmifyPixelId` → pixel da Utmify (opcional)
+
+A cor do aviso "Seu vídeo já começou / Clique para ouvir" (roxo no Upsell 1,
+laranja no Upsell 2) é configurada no painel do vturb, em cada player.
