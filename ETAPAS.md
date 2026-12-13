@@ -1,5 +1,7 @@
 # Mapa do quiz — etapa por etapa
 
+Link do funil A: **https://stronglifeusa.online/quiz-memoria/**
+
 Fluxo: **Tela inicial → "Quem" → ramo EU (a pessoa tem o problema) ou ramo FAM (é para um familiar) → mesma sequência de etapas → página de venda (VSL)**.
 
 Os dois ramos têm as mesmas etapas (02 a 27); só muda o texto (eu × meu familiar). Os textos abaixo são do ramo EU.

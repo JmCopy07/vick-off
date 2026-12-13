@@ -1,0 +1,3 @@
+# Raiz do domínio -> funil A (quiz). As UTMs da URL vão junto.
+# Para mandar a raiz para outro lugar, troque o destino abaixo (ex.: /guia-memoria/).
+/  /quiz-memoria/  302

@@ -5,15 +5,16 @@
 ```
 site/
 ├── public/                 ← É ISTO que vai pro Cloudflare Pages
-│   ├── index.html          ← o quiz (layout, lógica e CONFIGURAÇÃO no topo)
+│   ├── quiz-memoria/       ← FUNIL A (quiz) — link: seudominio.com/quiz-memoria/
+│   │   ├── index.html      ← o quiz (layout, lógica e CONFIGURAÇÃO no topo)
+│   │   └── data/           ← etapas do quiz (quiz.json = versão no ar, quiz-a.json = versão A antiga)
+│   ├── _redirects          ← raiz do domínio (/) redireciona para /quiz-memoria/
+│   ├── 404.html            ← página de "não encontrado"
 │   ├── back/index.html     ← página de BACK REDIRECT (link: seudominio.com/back/)
 │   ├── up1/index.html      ← UPSELL 1 (link: seudominio.com/up1/)
 │   ├── up2/index.html      ← UPSELL 2 (link: seudominio.com/up2/)
 │   ├── _headers            ← cache e segurança do Cloudflare
 │   ├── favicon.ico
-│   ├── data/
-│   │   ├── quiz.json       ← todas as etapas do quiz (versão no ar)
-│   │   └── quiz-a.json     ← versão A antiga (só abre com ?xqv=A)
 │   └── assets/
 │       ├── img/            ← imagens (avif + webp, vários tamanhos)
 │       ├── fonts/          ← fonte Poppins
@@ -31,7 +32,7 @@ site/
 **Pelo Git:** suba a pasta `site` num repositório. No Cloudflare, deixe
 "Build command" vazio e "Build output directory" = `public`.
 
-## Onde mexer (topo do public/index.html, bloco "CONFIGURAÇÃO DO SEU QUIZ")
+## Onde mexer (topo do public/quiz-memoria/index.html, bloco "CONFIGURAÇÃO DO SEU QUIZ")
 
 - `transicao` → VSL curta Etapa 1 (meio do quiz, etapas EU 22 / FAM 22) — já preenchido
 - `venda` → VSL curta Etapa 2 (última página, VSL) — já preenchido

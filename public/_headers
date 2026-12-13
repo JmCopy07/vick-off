@@ -6,11 +6,7 @@
   Cache-Control: public, max-age=604800
 
 # Páginas e dados do quiz: sempre conferir se há versão nova (deploy aparece na hora)
-/
-  Cache-Control: public, max-age=0, must-revalidate
-/index.html
-  Cache-Control: public, max-age=0, must-revalidate
-/data/*
+/quiz-memoria/*
   Cache-Control: public, max-age=0, must-revalidate
 
 # Segurança básica (não bloqueia vturb nem pixels)
